@@ -1,0 +1,154 @@
+.title{
+    color: rgba(15, 23, 42, 1);
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 47.85px;
+line-height: 57.42px;
+letter-spacing: -0.96px;
+vertical-align: middle;
+}
+.description{
+    color: rgba(100, 116, 139, 1);
+    font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 21.27px;
+leading-trim: NONE;
+line-height: 31.9px;
+letter-spacing: 0px;
+vertical-align: middle;
+}
+.header{
+    width: 1781.0833740234375;
+height: 135.19166564941406;
+}
+.card{
+   background: rgba(255, 255, 255, 1);
+   border: 1.33px solid rgba(226, 232, 240, 1);
+width: 400.3333435058594px;
+height: 530.5291748046875px;
+border-radius: 18.61px;
+border-width: 1.33px;
+padding: 15.95px;
+}
+.photo{
+  width:100%;
+
+border: radius 50px;
+}
+.text1{
+ color: rgba(15, 23, 42, 1);
+font-family: Poppins;
+margin-top: 10px;
+font-weight: 700;
+font-style: Bold;
+font-size: 21.93px;
+line-height: 28.51px;
+vertical-align: middle;
+width: 390.7749938964844px;
+height: 29px;
+}
+.star{
+  width: 17.759143829345703px;
+height: 16.995765686035156px;
+opacity: 1;
+top: 2.38px;
+left: 1.75px;
+padding-top: 3%;
+  
+}
+.text2{
+    color: rgba(15, 23, 42, 1);
+    font-family: Poppins;
+font-weight: 600;
+margin-top: 10px;
+font-style: SemiBold;
+font-size: 18.61px;
+line-height: 100%;
+letter-spacing: 0px;
+vertical-align: middle;
+}
+.bracket1{
+  color: rgba(100, 116, 139, 1);
+  font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 17.94px;
+line-height: 100%;
+vertical-align: middle;
+}
+.rating{
+    display: flex;
+    gap:6.65px;
+    width: 390.7749938964844px;
+height: 29.329166412353516px;
+}
+.text3{
+    color: rgba(15, 23, 42, 1);
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 26.58px;
+margin-top: 10px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0px;
+vertical-align: middle;
+
+}
+.bracket2{
+      color: rgba(100, 116, 139, 1);
+      font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 18.61px;
+line-height: 100%;
+letter-spacing: 0px;
+vertical-align: middle;
+text-decoration: line-through;
+padding-top: 15px;
+
+
+}
+.rupuees{
+    display:flex;
+    gap:6.65px;
+    text-align: center;
+    width: 390.7749938964844px;
+height: 50.50833511352539px;
+padding-top: 10.63px;
+
+}
+.button{
+    background: rgba(0, 82, 255, 1);
+    display: flex;
+    width:90%;
+    height: 10%;
+border-radius: 10.63px;
+box-sizing: border-box;
+
+color: rgba(255, 255, 255, 1);
+font-family: Poppins;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 18.61px;
+text-align:center;
+margin:10px;
+padding-top:7px;
+padding-left:30%;
+
+}
+.cards-container{
+    padding-top: 31.4px;
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 31.4px;
+    width: 1781.0833740234375px;
+height: 1087.6417236328125px;
+row-gap: 26.58px;
+column-gap: 26.58px;
+}
+
+

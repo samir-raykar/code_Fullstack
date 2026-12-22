@@ -1,0 +1,92 @@
+body{
+    background-color: black;
+    border-color: aliceblue;
+}
+.tree{
+    position:relative;
+    left:610px;
+}
+.star{
+    position:relative;
+    left:733px;
+    top:70px;
+}
+.box1{
+    position: absolute;
+    top:450px;
+    left:600px;
+}
+.box2{
+   position: absolute;
+    top:500px;
+    left:550px;
+}
+.box3{
+    position: absolute;
+    top:450px;
+    left:830px;
+}
+.box4{
+    position: absolute;
+    top:480px;
+    left:920px;
+}
+.star{
+    animation: move 6s linear; 
+}
+@keyframes move{
+    from{
+        transform:translate(0px,400px);
+    }
+    to{
+         transform:translate(0px,0px);
+    }
+}
+.box3{
+    animation: move3 3s linear; 
+}
+@keyframes move3{
+    from{
+        transform:translate(500px,0px);
+    }
+    to{
+         transform:translate(0px,0px);
+    }
+}
+.box4{
+    animation: move4 5s linear; 
+}
+@keyframes move4{
+    from{
+        transform:translate(500px,0px);
+    }
+    to{
+         transform:translate(0px,0px);
+    }
+}
+.box1{
+    animation: move1 3s linear; 
+}
+@keyframes move1{
+    from{
+        transform:translate(-500px,0px);
+    }
+    to{
+         transform:translate(0px,0px);
+    }
+}
+.box2{
+    animation: move2 5s linear; 
+}
+@keyframes move2{
+    from{
+        transform:translate(-500px,0px);
+    }
+    to{
+         transform:translate(0px,0px);
+    }
+}
+
+
+
+
